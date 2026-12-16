@@ -1,6 +1,6 @@
 # Nasıl yapılır ve senaryolar
 
-Programdaki **Yardım** (F1) ekranının kısa hâlidir. Örneklerdeki kişi ve firmalar uydurmadır.
+Programdaki **Yardım** (F1) ekranının kısa hâlidir. Örneklerdeki kişi ve firmalar uydurmadır; resimlerde kişi ve firma bilgileri ayrıca bulanıklaştırılmıştır.
 
 **Nasıl yapılır:** [Fatura kesme](#fatura-kesme) · [İskonto](#iskonto) · [İmza](#sms-ile-imza) · [İade](#iade-faturası) · [İptal talebi](#iptal-talebi) · [Tahsilat ve ekstre](#tahsilat-ve-ekstre) · [E-posta](#e-postayla-gönderme) · [Yedek](#yedek)
 **Senaryolar:** [1](#1-tamirci-her-gün-birkaç-küçük-fatura) · [2](#2-toptancı-veresiye-çalışan-müşteriler) · [3](#3-temizlik-firması-tevkifatlı-fatura) · [4](#4-yanlış-fatura-imzalandı) · [5](#5-yeni-macbooka-geçiş)
@@ -14,6 +14,12 @@ Programdaki **Yardım** (F1) ekranının kısa hâlidir. Örneklerdeki kişi ve 
 
 Küsuru virgülle yaz (2,5). Taslağı düzeltmek için **Kestiklerim › Düzenle**, silmek için **Diğer › Sil**.
 
+![Yeni fatura ekranı](resim/yeni-fatura.png)
+
+Aynı müşteriye aynı tarihte aynı tutarda fatura varsa program kaydetmeden önce uyarır. Aynı satışsa **Vazgeç**, ayrı bir satışsa **Yine de kaydet**.
+
+![Aynı fatura uyarısı](resim/ayni-fatura.png)
+
 ### İskonto
 Her satırda **İskonto oranı** ve **İskonto tutarı** vardır. Birini yaz, öbürü hesaplanır. Son yazdığın esas alınır: fiyat ya da miktar değişirse o sabit kalır.
 
@@ -23,6 +29,8 @@ Her satırda **İskonto oranı** ve **İskonto tutarı** vardır. Birini yaz, ö
 3. Kodu yaz, **İmzala**'ya bas. Durumun **İmzalı** olduğunu gör.
 
 Program sonucu doğrulayamadığını söylerse yeni kod isteme; önce listeyi yenile.
+
+![Kestiklerim: imzasız taslak ve imzalı faturalar](resim/kestiklerim.png)
 
 ### İade faturası
 Aldığın malı satıcıya geri gönderirken kesersin. Tipi **İade** yap, satıcının sana kestiği faturanın numarasını ve tarihini yaz, yalnız geri giden malları gir. Fiyat ve KDV oranı alış faturasındakiyle aynı olsun.
@@ -34,6 +42,10 @@ Aldığın malı satıcıya geri gönderirken kesersin. Tipi **İade** yap, sat�
 1. **Cari hesaplar › Faturaları portaldan al** ile imzalı faturaları borca yaz.
 2. Para gelince **Tahsilat gir**. Dekontu pencereye sürükle, önerilen bilgileri kontrol et, kaydet.
 3. Müşterinin **Ekstre**'sini aç, tarih aralığını seç, **Paylaş**'a bas.
+
+![Cari hesaplar: müşteri bakiyeleri](resim/cari-hesaplar.png)
+
+![Ekstre](resim/ekstre.png)
 
 Programdan önceki bakiyeyi **Açılış fişi** ile yaz.
 

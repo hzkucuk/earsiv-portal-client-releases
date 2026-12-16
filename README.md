@@ -10,6 +10,10 @@ GİB e-Arşiv Portal'ında fatura kesen küçük işletmeler için Mac programı
 
 **İçindekiler:** [Neden?](#neden) · [Özellikler](#özellikler) · [Kurulum](#kurulum) · [İlk faturan](#ilk-faturan) · [Nasıl yapılır ve senaryolar](docs/KULLANIM.md) · [Verilerin nerede?](#verilerin-nerede) · [Neler yapamaz?](#neler-yapamaz) · [Destek](#destek)
 
+![Yeni fatura ekranı: müşteri bilgileri, iki satır, iskonto ve ödenecek tutar](docs/resim/yeni-fatura.png)
+
+*Resimlerdeki kayıtlar uydurmadır; kişi ve firma bilgileri ayrıca bulanıklaştırılmıştır.*
+
 ## Neden?
 
 Portal faturayı keser. Müşteriyi tanımak, borcu takip etmek, belgeyi saklamak sana kalır. Program bunları ekler:
@@ -26,6 +30,7 @@ Portal faturayı keser. Müşteriyi tanımak, borcu takip etmek, belgeyi saklama
 - Satır satır KDV (%1, %10, %20); iskonto oranı ve tutarı birbirini hesaplar
 - Tutarlar portalın kendi hesap yöntemiyle bulunur
 - Birden çok taslağı tek SMS koduyla imzalama
+- Aynı müşteriye aynı gün aynı tutarda ikinci fatura kesilirken uyarı
 - İptal ve itiraz talebi gönderme, gelen talebe cevap verme
 - Tedarikçinin PDF'inden ya da fotoğrafından satır okuma, barkod, proforma
 
@@ -33,6 +38,8 @@ Portal faturayı keser. Müşteriyi tanımak, borcu takip etmek, belgeyi saklama
 - Müşteri bakiyesi, ekstre, açılış fişi
 - Dekont ekleyerek tahsilat girişi; okunabilen dekonttan tutar, tarih ve müşteri önerisi
 - Logolu ekstreyi yazdırma, PDF kaydetme, e-postayla gönderme
+
+![Ekstre ekranı: fatura borca, havale alacağa yazılmış, bakiye hesaplanmış](docs/resim/ekstre.png)
 
 **Arşiv ve güvenlik**
 - İmzalı faturayı PDF ve zip olarak düzenli klasörlere indirme
